@@ -1,0 +1,3 @@
+[submodule "xtempo"]
+	path = xtempo
+	url = https://github.com/monsoon235/fake-cuda.git
